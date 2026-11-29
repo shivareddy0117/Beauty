@@ -455,7 +455,7 @@ window.JOBS_DATA = [
     "state": "WA",
     "title": "Data Engineer I, SPIV Data Engineering",
     "university_job": null,
-    "updated_time": "1 day",
+    "updated_time": "2 days",
     "url_next_step": "https://account.amazon.jobs/jobs/10616076/apply",
     "team.id": null,
     "team.business_category_id": null,
