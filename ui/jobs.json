@@ -65,7 +65,7 @@
     "state": "WA",
     "title": "Senior Data Engineer, Amazon Leo ProdOps",
     "university_job": null,
-    "updated_time": "about 8 hours",
+    "updated_time": "1 day",
     "url_next_step": "https://account.amazon.jobs/jobs/10624102/apply",
     "team.id": null,
     "team.business_category_id": null,
@@ -118,7 +118,7 @@
     "state": "TX",
     "title": "Data Engineer II - AMZ26680.3",
     "university_job": null,
-    "updated_time": "2 days",
+    "updated_time": "3 days",
     "url_next_step": "https://account.amazon.jobs/jobs/10621984/apply",
     "team.id": null,
     "team.business_category_id": null,
@@ -171,7 +171,7 @@
     "state": "WA",
     "title": "Data Engineer",
     "university_job": null,
-    "updated_time": "about 12 hours",
+    "updated_time": "1 day",
     "url_next_step": "https://account.amazon.jobs/jobs/10627022/apply",
     "team.id": null,
     "team.business_category_id": null,
@@ -191,5 +191,15 @@
     "team.title": null,
     "team.headline": null,
     "team.description": null
+  },
+  {
+    "id": "1970393557133849",
+    "title": "Principal Data Engineer",
+    "company": "Microsoft",
+    "location": "United States, Multiple Locations, Multiple Locations",
+    "posted_date": "2026-12-12T01:01:46",
+    "url_next_step": "https://jobs.careers.microsoft.com/global/en/job/1970393557133849",
+    "description_short": "...",
+    "source": "Microsoft"
   }
 ]
