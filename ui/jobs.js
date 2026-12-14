@@ -65,7 +65,7 @@ window.JOBS_DATA = [
     "state": "WA",
     "title": "Senior Data Engineer, Amazon Leo ProdOps",
     "university_job": null,
-    "updated_time": "1 day",
+    "updated_time": "2 days",
     "url_next_step": "https://account.amazon.jobs/jobs/10624102/apply",
     "team.id": null,
     "team.business_category_id": null,
