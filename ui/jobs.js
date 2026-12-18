@@ -457,7 +457,7 @@ window.JOBS_DATA = [
     "state": "WA",
     "title": "Data Engineer II, ShipTech Analytics",
     "university_job": null,
-    "updated_time": "about 14 hours",
+    "updated_time": "about 21 hours",
     "url_next_step": "https://account.amazon.jobs/jobs/10631692/apply",
     "team.id": null,
     "team.business_category_id": null,
