@@ -1,15 +1,5 @@
 [
   {
-    "id": "1970393557133849",
-    "title": "Principal Data Engineer",
-    "company": "Microsoft",
-    "location": "United States, Multiple Locations, Multiple Locations",
-    "posted_date": "2026-12-12T01:01:46",
-    "url_next_step": "https://jobs.careers.microsoft.com/global/en/job/1970393557133849",
-    "description_short": "...",
-    "source": "Microsoft"
-  },
-  {
     "basic_qualifications": "Position Requirements:<br/><br/>Bachelor's degree or foreign equivalent in Computer Science, Engineering, Information Systems, Mathematics, or a related field and three years of experience in the job offered, or as a Operations Research Analyst, Database Developer, or a related occupation. Must have one year of experience in the following skill(s): developing and operating large-scale data structures for business intelligence analytics using each of the following: ETL/ELT processes; OLAP technologies; data modeling; SQL; and Oracle.#0000",
     "business_category": "no-business-category",
     "city": "Santa Barbara",
@@ -341,7 +331,7 @@
     "state": "WA",
     "title": "Data Engineer, Secure Third-Party Tools",
     "university_job": null,
-    "updated_time": "about 23 hours",
+    "updated_time": "1 day",
     "url_next_step": "https://account.amazon.jobs/jobs/10631461/apply",
     "team.id": null,
     "team.business_category_id": null,
@@ -510,7 +500,7 @@
     "state": "CA",
     "title": "Robotics Data Engineer, Frontier AI & Robotics (FAR)",
     "university_job": null,
-    "updated_time": "about 22 hours",
+    "updated_time": "1 day",
     "url_next_step": "https://account.amazon.jobs/jobs/10632154/apply",
     "team.id": null,
     "team.business_category_id": null,
