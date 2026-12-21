@@ -223,7 +223,7 @@ window.JOBS_DATA = [
     "state": "WA",
     "title": "Data Engineer, Central InfraOps Analytics Team",
     "university_job": null,
-    "updated_time": "4 days",
+    "updated_time": "5 days",
     "url_next_step": "https://account.amazon.jobs/jobs/10630858/apply",
     "team.id": null,
     "team.business_category_id": null,
