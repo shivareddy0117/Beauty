@@ -1,15 +1,5 @@
 window.JOBS_DATA = [
   {
-    "id": "1970393557132042",
-    "title": "Data Engineer II - Data Platform",
-    "company": "Microsoft",
-    "location": "United States, Washington, Redmond",
-    "posted_date": "2026-12-17T21:16:36",
-    "url_next_step": "https://jobs.careers.microsoft.com/global/en/job/1970393557132042",
-    "description_short": "...",
-    "source": "Microsoft"
-  },
-  {
     "basic_qualifications": "- 3+ years of vendor management experience<br/>- 4+ years of relevant work in a data center or other critical environment experience<br/>- 5+ years of data center engineering or operations experience<br/>- 5+ years of Microsoft Office including Outlook, Word, and Excel experience<br/>- Bachelor's degree in Electrical Engineering, Mechanical Engineering, or a related field<br/>- Experience in vendor management<br/>- Experience in a data center or other critical environment<br/>- Experience in data center engineering or operations<br/>- Experience with Microsoft Office including Outlook, Word, and Excel",
     "business_category": "operations",
     "city": "San Francisco",
@@ -549,7 +539,7 @@ window.JOBS_DATA = [
     "state": "AZ",
     "title": "Data Engineer II - AMZ10573429",
     "university_job": null,
-    "updated_time": "1 day",
+    "updated_time": "2 days",
     "url_next_step": "https://account.amazon.jobs/jobs/10637005/apply",
     "team.id": null,
     "team.business_category_id": null,
@@ -604,7 +594,7 @@ window.JOBS_DATA = [
     "state": "WA",
     "title": "Senior Data Engineer, Leo Telemetry Platform",
     "university_job": null,
-    "updated_time": "about 21 hours",
+    "updated_time": "1 day",
     "url_next_step": "https://account.amazon.jobs/jobs/10637392/apply",
     "team.id": null,
     "team.business_category_id": null,
