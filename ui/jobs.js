@@ -1,35 +1,5 @@
 window.JOBS_DATA = [
   {
-    "id": "R1119744",
-    "title": "Data Engineer",
-    "company": "CVS Health",
-    "location": "CT - Hartford",
-    "posted_date": "2026-12-18T20:55:10.088029",
-    "url_next_step": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/CT---Hartford/Data-Engineer_R1119744",
-    "description_short": "Data Engineer",
-    "source": "CVS Health"
-  },
-  {
-    "id": "R1131853",
-    "title": "Staff Data Engineer \u2013 Data Governance",
-    "company": "CVS Health",
-    "location": "CT - Hartford",
-    "posted_date": "2026-12-18T20:55:10.088050",
-    "url_next_step": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/CT---Hartford/Staff-Data-Engineer---Data-Governance_R1131853",
-    "description_short": "Staff Data Engineer \u2013 Data Governance",
-    "source": "CVS Health"
-  },
-  {
-    "id": "R1131837",
-    "title": "Staff Data Engineer \u2013 Data Governance",
-    "company": "CVS Health",
-    "location": "CT - Hartford",
-    "posted_date": "2026-12-18T20:55:10.088059",
-    "url_next_step": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/CT---Hartford/Staff-Data-Engineer---Data-Governance_R1131837",
-    "description_short": "Staff Data Engineer \u2013 Data Governance",
-    "source": "CVS Health"
-  },
-  {
     "basic_qualifications": "- 3+ years of data engineering experience<br/>- Bachelor's degree or foreign equivalent in Computer Science, Engineering, Information Systems, Mathematics, or a related field<br/>- Proficiency in Python, Scala, or equivalent scripting language for data pipeline development; working knowledge of distributed systems concepts including MPP architectures and data storage and compute tradeoffs<br/>- Experience designing and building ETL pipelines and data workflows in cloud environments; experience with AWS data tools including Redshift, S3, Glue, and Athena<br/>- Proficiency in SQL and experience building logical and physical data models for complex, large-scale datasets",
     "business_category": "finance",
     "city": "Jersey City",
