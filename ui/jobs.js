@@ -138,16 +138,6 @@ window.JOBS_DATA = [
     "team.description": null
   },
   {
-    "id": "R1131821",
-    "title": "Sr. Data Engineer - Data Governance/Analyst",
-    "company": "CVS Health",
-    "location": "CT - Hartford",
-    "posted_date": "2026-12-21T21:54:56.435343",
-    "url_next_step": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/CT---Hartford/Sr-Data-Engineer---Data-Governance-Analyst_R1131821",
-    "description_short": "Sr. Data Engineer - Data Governance/Analyst",
-    "source": "CVS Health"
-  },
-  {
     "basic_qualifications": "- Bachelor's degree or foreign equivalent in Computer Science, Engineering, Information Systems, Mathematics, or a related field<br/>- 3+ years of data engineering experience<br/>- 2+ years of analyzing and interpreting data with Redshift, Oracle, NoSQL etc. experience<br/>- Experience with data modeling, warehousing and building ETL pipelines<br/>- Experience programming with at least one modern language such as C++, C#, Java, Python, Golang, PowerShell, Ruby",
     "business_category": "retail",
     "city": "Seattle",
@@ -179,7 +169,7 @@ window.JOBS_DATA = [
     "state": "WA",
     "title": "Data Engineer II, Prime Air",
     "university_job": null,
-    "updated_time": "about 13 hours",
+    "updated_time": "about 21 hours",
     "url_next_step": "https://account.amazon.jobs/jobs/10638302/apply",
     "team.id": null,
     "team.business_category_id": null,
