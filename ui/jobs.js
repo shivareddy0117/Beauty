@@ -41,7 +41,7 @@ window.JOBS_DATA = [
     "state": "AZ",
     "title": "Data Engineer II - AMZ10573429",
     "university_job": null,
-    "updated_time": "6 days",
+    "updated_time": "7 days",
     "url_next_step": "https://account.amazon.jobs/jobs/10637005/apply",
     "team.id": null,
     "team.business_category_id": null,
